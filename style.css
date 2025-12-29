@@ -1,0 +1,42 @@
+ body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+
+select, input[type="file"], button {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+button {
+  background-color: #0078d7;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:disabled {
+  background-color: #aaa;
+}
+
+#riskBar {
+  height: 20px;
+  width: 100%;
+  background-color: #eee;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+#riskFill {
+  height: 100%;
+  width: 0%;
+  background-color: green;
+}
+
+.safe { color: green; }
+.caution { color: orange; }
+.not-safe { color: red; }
+

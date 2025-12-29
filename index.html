@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Food Safety Checker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Food Safety Checker</h1>
+
+  <select id="foodSelect">
+    <option value="">-- Select Food --</option>
+    <option value="apple">Apple</option>
+    <option value="banana">Banana</option>
+    <option value="groundnuts">Groundnuts</option>
+    <option value="cassava">Cassava</option>
+    <option value="mushroom">Mushroom</option>
+  </select>
+
+  <input type="file" id="foodImage" accept="image/*">
+  <img id="preview" style="max-width: 100%; margin-bottom: 12px; display: none;">
+
+  <button id="analyzeBtn" onclick="analyzeFood()">Analyze Food</button>
+
+  <div class="loader" id="loader" style="display:none;">Loading...</div>
+
+  <div class="result">
+    <p id="status"></p>
+    <p id="message"></p>
+  </div>
+
+  <div id="riskBarContainer" style="display: none;">
+    <label>Risk Level:</label>
+    <div id="riskBar">
+      <div id="riskFill"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
